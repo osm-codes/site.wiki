@@ -21,3 +21,9 @@ Por hora rodando em inglês, em https://osm.codes/mediawiki/
 ![image](https://user-images.githubusercontent.com/1651447/201915910-3de5071d-b7a1-46fc-b9c3-b31e138a81cc.png)
 
 falta portanto passar a pasta de imagens para um local seguro. Idealmente até a lib pode ser em /var/lib. cache ainda não precisa, audiência muito baixa não justifica.
+
+## Decisões secundárias
+
+Lembrar que, depois que tudo funcionando, precisaremos do editor de texto amigável.  Neste guia fala de `apt php-x` adicionais para o parsoid, https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu#Optional_useful_packages
+
+
