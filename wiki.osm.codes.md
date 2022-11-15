@@ -20,3 +20,4 @@ Por hora rodando em inglês, em https://osm.codes/mediawiki/
 
 ![image](https://user-images.githubusercontent.com/1651447/201915910-3de5071d-b7a1-46fc-b9c3-b31e138a81cc.png)
 
+falta portanto passar a pasta de imagens para um local seguro. Idealmente até a lib pode ser em /var/lib.
