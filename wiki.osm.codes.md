@@ -22,8 +22,19 @@ Por hora rodando em inglês, em https://osm.codes/mediawiki/
 
 falta portanto passar a pasta de imagens para um local seguro. Idealmente até a lib pode ser em /var/lib. cache ainda não precisa, audiência muito baixa não justifica.
 
-## Decisões secundárias
+## Instalações secundárias
 
 Lembrar que, depois que tudo funcionando, precisaremos do editor de texto amigável.  Neste guia fala de `apt php-x` adicionais para o parsoid, https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu#Optional_useful_packages
 
+Ver também https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu#Optional:_Configure_PHP
 
+## Decisões
+
+* usar NGINX, não Apache. Usar [Pretty URLs](https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Debian_or_Ubuntu#Pretty_URLs).
+* usar PostgreSQL, não MariaDB
+* [permitir Uploads](https://www.mediawiki.org/wiki/Manual:Configuring_file_uploads) 
+* permitir maior uso da RAM
+* usar logo diferenciado
+* permitir [InstantCommons](https://www.mediawiki.org/wiki/InstantCommons)  e interoperabilidade com Wikipedia e Wikidata
+* obrigrar Login para edições, página default sem edit liberado.
+* ...
